@@ -1,0 +1,249 @@
+[
+  {
+    "id": "oversize-cropped-sangue-latino-carvao",
+    "nome": "Sangue Latino / Carvão",
+    "modelo": "Oversize Cropped White",
+    "paleta": "Marfim e carvão",
+    "secao": "favoritos",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/oversize-cropped/sangue-latino-carvao/frente.webp",
+        "alt": "Sangue Latino / Carvão, Oversize Cropped White, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/oversize-cropped/sangue-latino-carvao/costas.webp",
+        "alt": "Sangue Latino / Carvão, Oversize Cropped White, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "oversize-cropped-sangue-latino-cartaz",
+    "nome": "Sangue Latino / Cartaz",
+    "modelo": "Oversize Cropped White",
+    "paleta": "Verde oliva",
+    "secao": "favoritos",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/oversize-cropped/sangue-latino-cartaz/frente.webp",
+        "alt": "Sangue Latino / Cartaz, Oversize Cropped White, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/oversize-cropped/sangue-latino-cartaz/costas.webp",
+        "alt": "Sangue Latino / Cartaz, Oversize Cropped White, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "oversize-cropped-poema-luz-baixa",
+    "nome": "Poema / Luz baixa",
+    "modelo": "Oversize Cropped White",
+    "paleta": "Azul-noite",
+    "secao": "favoritos",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/oversize-cropped/poema-luz-baixa/frente.webp",
+        "alt": "Poema / Luz baixa, Oversize Cropped White, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/oversize-cropped/poema-luz-baixa/costas.webp",
+        "alt": "Poema / Luz baixa, Oversize Cropped White, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "oversize-cropped-sangue-latino-rosa",
+    "nome": "Sangue Latino / Rosa",
+    "modelo": "Oversize Cropped White",
+    "paleta": "Rosa antigo",
+    "secao": "rosa",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/oversize-cropped/sangue-latino-rosa/frente.webp",
+        "alt": "Sangue Latino / Rosa, Oversize Cropped White, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/oversize-cropped/sangue-latino-rosa/costas.webp",
+        "alt": "Sangue Latino / Rosa, Oversize Cropped White, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "oversize-cropped-sangue-latino-branca-rosa",
+    "nome": "Sangue Latino / Branco e rosa",
+    "modelo": "Oversize Cropped White",
+    "paleta": "Branco e rosa",
+    "secao": "rosa",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/oversize-cropped/sangue-latino-branca-rosa/frente.webp",
+        "alt": "Sangue Latino / Branco e rosa, Oversize Cropped White, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/oversize-cropped/sangue-latino-branca-rosa/costas.webp",
+        "alt": "Sangue Latino / Branco e rosa, Oversize Cropped White, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "juccy-sangue-latino-carvao",
+    "nome": "Sangue Latino / Carvão",
+    "modelo": "JUCCY Boyfriend’s tshirt",
+    "paleta": "Marfim e carvão",
+    "secao": "favoritos",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/juccy/sangue-latino-carvao/frente.webp",
+        "alt": "Sangue Latino / Carvão, JUCCY Boyfriend’s tshirt, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/juccy/sangue-latino-carvao/costas.webp",
+        "alt": "Sangue Latino / Carvão, JUCCY Boyfriend’s tshirt, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "juccy-sangue-latino-cartaz",
+    "nome": "Sangue Latino / Cartaz",
+    "modelo": "JUCCY Boyfriend’s tshirt",
+    "paleta": "Verde oliva",
+    "secao": "favoritos",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/juccy/sangue-latino-cartaz/frente.webp",
+        "alt": "Sangue Latino / Cartaz, JUCCY Boyfriend’s tshirt, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/juccy/sangue-latino-cartaz/costas.webp",
+        "alt": "Sangue Latino / Cartaz, JUCCY Boyfriend’s tshirt, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "juccy-poema-luz-baixa",
+    "nome": "Poema / Luz baixa",
+    "modelo": "JUCCY Boyfriend’s tshirt",
+    "paleta": "Azul-noite",
+    "secao": "favoritos",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/juccy/poema-luz-baixa/frente.webp",
+        "alt": "Poema / Luz baixa, JUCCY Boyfriend’s tshirt, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/juccy/poema-luz-baixa/costas.webp",
+        "alt": "Poema / Luz baixa, JUCCY Boyfriend’s tshirt, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "juccy-agua-do-ceu-passaro",
+    "nome": "Água do Céu-Pássaro",
+    "modelo": "JUCCY Boyfriend’s tshirt",
+    "paleta": "Terracota",
+    "secao": "extras",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/juccy/agua-do-ceu-passaro/frente.webp",
+        "alt": "Água do Céu-Pássaro, JUCCY Boyfriend’s tshirt, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/juccy/agua-do-ceu-passaro/costas.webp",
+        "alt": "Água do Céu-Pássaro, JUCCY Boyfriend’s tshirt, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "juccy-inclassificaveis",
+    "nome": "Inclassificáveis",
+    "modelo": "JUCCY Boyfriend’s tshirt",
+    "paleta": "Vinho e dourado",
+    "secao": "extras",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/juccy/inclassificaveis/frente.webp",
+        "alt": "Inclassificáveis, JUCCY Boyfriend’s tshirt, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/juccy/inclassificaveis/costas.webp",
+        "alt": "Inclassificáveis, JUCCY Boyfriend’s tshirt, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "juccy-sangue-latino-rosa",
+    "nome": "Sangue Latino / Rosa",
+    "modelo": "JUCCY Boyfriend’s tshirt",
+    "paleta": "Rosa antigo",
+    "secao": "rosa",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/juccy/sangue-latino-rosa/frente.webp",
+        "alt": "Sangue Latino / Rosa, JUCCY Boyfriend’s tshirt, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/juccy/sangue-latino-rosa/costas.webp",
+        "alt": "Sangue Latino / Rosa, JUCCY Boyfriend’s tshirt, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "juccy-sangue-latino-branca-rosa",
+    "nome": "Sangue Latino / Branco e rosa",
+    "modelo": "JUCCY Boyfriend’s tshirt",
+    "paleta": "Branco e rosa",
+    "secao": "rosa",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/juccy/sangue-latino-branca-rosa/frente.webp",
+        "alt": "Sangue Latino / Branco e rosa, JUCCY Boyfriend’s tshirt, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/juccy/sangue-latino-branca-rosa/costas.webp",
+        "alt": "Sangue Latino / Branco e rosa, JUCCY Boyfriend’s tshirt, vista de costas"
+      }
+    ]
+  },
+  {
+    "id": "blusa-risca-de-giz",
+    "nome": "Risca de giz",
+    "modelo": "Blusa acinturada",
+    "paleta": "Grafite azulado",
+    "secao": "blusa",
+    "imagens": [
+      {
+        "lado": "frente",
+        "src": "imagens/blusa/risca-de-giz/frente.webp",
+        "alt": "Risca de giz, Blusa acinturada, vista de frente"
+      },
+      {
+        "lado": "costas",
+        "src": "imagens/blusa/risca-de-giz/costas.webp",
+        "alt": "Risca de giz, Blusa acinturada, vista de costas"
+      }
+    ]
+  }
+]

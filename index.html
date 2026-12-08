@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maria — Chapter XXI</title>
+<meta name="description" content="Um presente de aniversário para Maria">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F5F0E7">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maria-chapter-xxi.vercel.app/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Maria — Chapter XXI">
+<meta property="og:description" content="Um presente de aniversário para Maria">
+<meta property="og:image" content="https://maria-chapter-xxi.vercel.app/capa/link.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23732B3D'/%3E%3Ctext x='16' y='23' font-family='serif' font-size='21' text-anchor='middle' fill='%23F5F0E7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="capa/capa-rosa.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fontes/bodoni-moda-latin-500-normal.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main id="pagina">
+  <header class="capa">
+    <p class="capa-data" data-t="data">08.12.2026</p>
+    <h1 data-t="titulo">Maria.</h1>
+    <p class="capa-cap" data-t="capitulo">Chapter XXI</p>
+    <div class="capa-peca">
+      <img src="capa/capa-rosa.webp" width="1048" height="947" fetchpriority="high" alt="Sangue Latino / Rosa, JUCCY Boyfriend’s tshirt em rosa antigo, vista de frente">
+    </div>
+    <a class="botao" href="#carta" data-t="abrir">Abrir meu presente</a>
+  </header>
+
+  <section id="carta" class="carta" tabindex="-1" aria-label="Carta de aniversário">
+    <div class="papel" id="papel"></div>
+  </section>
+
+  <section class="colecao" aria-labelledby="t-colecao">
+    <h2 id="t-colecao" data-t="colecao">Escolhe as tuas favoritas</h2>
+    <p class="nota" data-t="nota"></p>
+
+    <section class="trilho" aria-labelledby="t-destaques">
+      <div class="trilho-topo"><h3 id="t-destaques" data-t="destaques"></h3><div class="setas"></div></div>
+      <ul class="carrossel" id="c-destaques"></ul>
+    </section>
+
+    <section class="trilho trilho-rosa" aria-labelledby="t-rosa">
+      <div class="trilho-topo"><h3 id="t-rosa" data-t="rosa"></h3><div class="setas"></div></div>
+      <ul class="carrossel" id="c-rosa"></ul>
+    </section>
+
+    <section class="sozinha" aria-labelledby="t-blusa">
+      <h3 id="t-blusa" data-t="blusa"></h3>
+      <ul id="c-blusa"></ul>
+    </section>
+
+    <details class="extras">
+      <summary data-t="extras"></summary>
+      <ul id="c-extras"></ul>
+    </details>
+  </section>
+
+  <section id="escolhas" class="escolhas" tabindex="-1" aria-labelledby="t-escolhas">
+    <h2 id="t-escolhas"><span data-t="escolhas">Suas escolhas</span> <span class="conta" id="conta">0</span></h2>
+    <p id="vazio" class="nota" data-t="vazio"></p>
+    <ul id="lista"></ul>
+    <div class="acoes" id="acoes" hidden>
+      <button type="button" class="botao" id="compartilhar" data-t="compartilhar"></button>
+      <button type="button" class="botao contorno" id="copiar" data-t="copiar"></button>
+    </div>
+    <p id="status" class="status" role="status"></p>
+    <textarea id="manual" readonly hidden rows="8" aria-label="Lista das tuas escolhas"></textarea>
+    <p class="nota pequena" data-t="avisoLocal"></p>
+  </section>
+
+  <footer>
+    <p class="rodape-nome" data-t="titulo">Maria.</p>
+    <p data-t="capitulo">Chapter XXI</p>
+    <p class="rodape-ass"><span data-t="despedida">Com carinho,</span> <span data-t="assinatura">Mayrom</span></p>
+  </footer>
+</main>
+
+<a class="flutuante" id="flutuante" href="#escolhas" hidden></a>
+
+<dialog id="visor" aria-labelledby="v-nome">
+  <div class="v-topo">
+    <div><h2 id="v-nome"></h2><p id="v-info"></p></div>
+    <button type="button" class="icone" id="v-fechar" aria-label="Fechar">✕</button>
+  </div>
+  <div class="palco" id="palco">
+    <img id="v-img" width="1440" height="1100" alt="" draggable="false">
+    <button type="button" class="icone lado esq" id="v-ant" aria-label="Vista anterior">‹</button>
+    <button type="button" class="icone lado dir" id="v-prox" aria-label="Próxima vista">›</button>
+    <button type="button" class="icone zoom" id="v-zoom" aria-pressed="false" aria-label="Ampliar foto">+</button>
+  </div>
+  <div class="v-controles">
+    <div class="linha">
+      <div class="grupo" id="v-vistas" role="group" aria-label="Vista"></div>
+      <span class="indice" id="v-indice" aria-live="polite"></span>
+    </div>
+    <div class="grupo opcoes" id="v-modelos" role="group"></div>
+    <div class="grupo opcoes" id="v-cores" role="group"></div>
+    <button type="button" class="botao curtir" id="v-curtir"></button>
+  </div>
+</dialog>
+
+<noscript><p style="padding:24px">Ativa o JavaScript pra abrir o presente.</p></noscript>
+</body>
+</html>
